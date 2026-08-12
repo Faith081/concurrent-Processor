@@ -94,6 +94,7 @@ public class app {
             System.out.println(result);
         }catch (InterruptedException | ExecutionException e){
           Thread.currentThread().interrupt();
+            System.out.println(e.getMessage());
         }
 
 
